@@ -10,7 +10,7 @@
   ],
   "main": "src/index.js",
   "dependencies": {
-    "@babel/core": "7.15.5",
+    "@babel/core": "7.29.6",
     "@react-three/drei": "7.6.1",
     "@react-three/fiber": "7.0.6",
     "babel-plugin-glsl": "1.0.0",
